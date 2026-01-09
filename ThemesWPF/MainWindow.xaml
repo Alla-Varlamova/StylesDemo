@@ -1,0 +1,23 @@
+﻿<Window x:Class="ThemesWPF.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ThemesWPF"
+        mc:Ignorable="d"
+        Style="{DynamicResource WindowStyle}"
+        Title="Темы WPF" Height="400" Width="500">
+    <Grid>
+        <StackPanel>
+            <ComboBox x:Name="styleBox" />
+            <Button Content="Hello WPF" Style="{DynamicResource ButtonStyle}" />
+            <TextBlock Text="Windows Presentation Foundation" 
+                       Style="{DynamicResource TextBlockStyle}" />
+            <TextBox Style="{DynamicResource TextBoxStyle}" />
+            <CheckBox Content="Выберите меня" Style="{DynamicResource CheckBoxStyle}"/>
+            <RadioButton Content="Опция 1" Style="{DynamicResource RadioButtonStyle}"/>
+            <RadioButton Content="Опция 2" Style="{DynamicResource RadioButtonStyle}"/>
+        </StackPanel>
+    </Grid>
+</Window>
+    
